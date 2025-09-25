@@ -23,7 +23,7 @@ public class Main {
         int opcion;
 
         do {
-            System.out.println("\n--- Comité Olímpico Guatemalteco ---");
+            System.out.println("\n---- Comité Olímpico Guatemalteco ----");
             System.out.println("1. Registrar nuevo atleta");
             System.out.println("2. Ver lista de atletas");
             System.out.println("3. Editar datos de un atleta");
